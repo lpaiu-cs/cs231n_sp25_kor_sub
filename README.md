@@ -17,6 +17,12 @@ Stanford cs231n 2025년 봄학기 유튜브 영상의 한글 자막 번역입니
 ----------
 ## Update
 
+### 2026.12.12
+
+[SRT Translator](https://github.com/lpaiu-cs/srt_en2ko_translator) 업데이트 후 전체 Lectures에 대한 번역을 재진행헀습니다.
+초안 모델은 gpt astra 6.3 low, 검수 모델은 terra 6.1 low, gemini4 neon low를 사용했습니다.
+
+
 ### 2026.05.13
 
 [SRT Translator](https://github.com/lpaiu-cs/srt_en2ko_translator)를 이용해서 전체 Lectures에 대한 번역을 새롭게 진행했습니다.
